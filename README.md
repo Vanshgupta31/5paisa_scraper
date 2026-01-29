@@ -38,28 +38,32 @@ The project demonstrates:
 
 ## 🏗️ Project Architecture
 
+## 📁 Project Architecture
+
 The project follows a modular and scalable structure:
+
+```text
 5paisa_scraper/
 │
 ├── scraper/
 │   ├── run_scraper.py        # Main scraper execution script
-│   ├── test_api.py           # API testing utility
+│   └── test_api.py           # API testing utility
 │
 ├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── app.js
+│   ├── index.html            # Frontend entry point
+│   ├── style.css             # Frontend styling
+│   └── app.js                # Frontend logic
 │
 ├── backend/
-│   ├── app.py
-│   └── requirements.txt
+│   ├── app.py                # Backend application logic
+│   └── requirements.txt     # Backend dependencies
 │
 ├── api/
-│   ├── main.py
-│   └── routes.py
+│   ├── main.py               # API entry point
+│   └── routes.py             # API route definitions
 │
 ├── database/
-│   └── schema.sql
+│   └── schema.sql            # Database schema
 │
 ├── docs/
 │   └── Technical_Documentation.pdf
@@ -67,9 +71,9 @@ The project follows a modular and scalable structure:
 ├── reports/
 │   └── Daily_Reports.pdf
 │
-├── requirements.txt
-├── README.md
-└── venv/
+├── requirements.txt          # Project-wide dependencies
+├── README.md                 # Project documentation
+└── venv/                     # Virtual environment
 
 
 ---
