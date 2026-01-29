@@ -1,0 +1,7 @@
+playwright
+pandas
+openpyxl
+httpx
+beautifulsoup4
+tqdm
+python-dotenv
